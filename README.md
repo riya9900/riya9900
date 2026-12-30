@@ -3,6 +3,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/riya9900/riya-portfolio"><img src="https://img.shields.io/badge/Portfolio-CEBEFF?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://github.com/riya9900?tab=repositories"><img src="https://img.shields.io/badge/Projects-CEBEFF?style=for-the-badge&logo=github&logoColor=black" alt="Projects"></a>
+  <a href="https://riya-portfolio-blue-alpha.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-CEBEFF?style=for-the-badge" alt="Portfolio"></a>
 </p>
