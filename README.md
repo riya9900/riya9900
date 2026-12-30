@@ -3,6 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://riya-portfolio-blue-alpha.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-CEBEFF?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/riya-kumari-882a7527b/"><img src="https://img.shields.io/badge/LinkedIn-CEBEFF?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://riya-portfolio-blue-alpha.vercel.app/"><img src="https://custom-icon-badges.demolab.com/badge/Portfolio-26164D?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/riya-kumari-882a7527b/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-26164D?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn"></a>
 </p>
