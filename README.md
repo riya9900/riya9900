@@ -4,4 +4,5 @@
 
 <p align="center">
   <a href="https://riya-portfolio-blue-alpha.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-CEBEFF?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/riya-kumari-882a7527b/"><img src="https://img.shields.io/badge/LinkedIn-CEBEFF?style=for-the-badge" alt="LinkedIn"></a>
 </p>
